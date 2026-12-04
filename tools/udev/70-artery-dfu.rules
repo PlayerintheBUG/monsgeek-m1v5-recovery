@@ -1,0 +1,3 @@
+# Artery AT32 mask-ROM DFU (RongYuan RY5088 keyboards: MonsGeek/AKKO M1 V5 HE/TMR ...)
+# Install: sudo cp 70-artery-dfu.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2e3c", ATTRS{idProduct}=="df11", MODE="0666"
